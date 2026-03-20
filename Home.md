@@ -22,7 +22,7 @@ Each nation selects an ethic during setup which affects balancing, role capacity
 | Minimal client API | ✅ Done |
 | Secure Networking | ✅ Done |
 | Properties, Real Estate & GPS | Planned |
-| Companies & Jobs | Planned |
+| Companies, Stock Market & Jobs | Planned |
 | Inter-server interactions | Planned |
 | Laws | *WIP* | 
 | Official Client | *WIP* |
