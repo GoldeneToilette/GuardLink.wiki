@@ -24,7 +24,7 @@ Each nation selects an ethic during setup which affects balancing, role capacity
 | Properties, Real Estate & GPS | Planned |
 | Companies, Stock Market & Jobs | Planned |
 | Inter-server interactions | Planned |
-| Laws | *WIP* | 
+| Laws & Taxes | *WIP* | 
 | Official Client | *WIP* |
 | Server GUI | *WIP* |
 
