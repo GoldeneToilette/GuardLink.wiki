@@ -11,7 +11,7 @@ Clients talk to  available servers via the discovery channel (65535 by default).
 After a successful login, the client owns a session key for future requests. For the duration of the session, the server switches to a different channel every 30 seconds. Depending on the nation settings, account registration may require an invite code. The client API handles most of the routine work (like the handshake and channel rotation) automatically.
 
 ### Ethics & Government types
-Each nation selects an ethic during setup which affects balancing, role capacity, and which features are available. Some mechanics are locked or unlocked depending on the ethic. An Authoritarian nation has a high "stability" modifier, allowing them to pass more laws than a nation with less stability. Most rules are defined in this [ruleset](https://github.com/GoldeneToilette/GuardLink/blob/main/settings.lua). Keep in mind that these rules are easy to bypass and it's up to the players using GuardLink to maintain fairness.
+Each nation selects an ethic during setup which affects balancing, role capacity, and which features are available. Some mechanics are locked or unlocked depending on the ethic. An Authoritarian nation has a high "stability" modifier, allowing them to pass more laws than a nation with less stability. Most rules are defined in this [ruleset](https://github.com/GoldeneToilette/GuardLink/blob/main/ruleset.lua). Keep in mind that these rules are easy to bypass and it's up to the players using GuardLink to maintain fairness.
 
 ### Features
 | Feature | Status |
