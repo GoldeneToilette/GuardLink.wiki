@@ -21,11 +21,12 @@ Each nation selects an ethic during setup which affects balancing, role capacity
 | Permission system | ✅ Done |
 | Minimal client API | ✅ Done |
 | Secure Networking | ✅ Done |
+| Laws & Taxes | ✅ Done | 
 | Properties, Real Estate & GPS | Planned |
 | Companies, Stock Market & Jobs | Planned |
 | Inter-server interactions | Planned |
-| Laws & Taxes | *WIP* | 
 | Official Client | *WIP* |
 | Server GUI | *WIP* |
+| Messenger | *WIP* |
 
 *If interested in contributing, feel free to reach out via discord DM (glittershitter) or the Computercraft discord server*
