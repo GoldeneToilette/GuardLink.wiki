@@ -6,7 +6,7 @@ GuardLink is a nation simulator and RP toolkit for ComputerCraft. Each server re
 ## Overview
 
 ### How it works
-Clients talk to  available servers via the discovery channel (65535 by default). All communication is encrypted with RSA for the initial handshake and AES for the session afterwards. The server's identity is cryptographically certified with a certificate authority that exists outside of the game, so clients can verify if the server is legitimate using a public master key. The security measures are not extensively tested and may contain vulnerabilities. While its more than enough for the average user, someone dedicated may circumvent them. 
+Clients talk to  available servers via the discovery channel (65535 by default). All communication is encrypted with RSA for the initial handshake and AES for the session afterwards. The server's identity is cryptographically certified with a certificate authority that exists outside of the game, so clients can verify if the server is legitimate using a public master key*¹. The security measures are not extensively tested and may contain vulnerabilities. While its more than enough for the average user, someone dedicated may circumvent them. 
 
 After a successful login, the client owns a session key for future requests. For the duration of the session, the server switches to a different channel every 30 seconds. Depending on the nation settings, account registration may require an invite code. The client API handles most of the routine work (like the handshake and channel rotation) automatically.
 
@@ -30,3 +30,5 @@ Each nation selects an ethic during setup which affects balancing, role capacity
 | Messenger | *WIP* |
 
 *If interested in contributing, feel free to reach out via discord DM (glittershitter) or the Computercraft discord server*
+
+**¹ Enabling the CA contacts an external Cloudflare Worker which stores your server's IP, nation name, public key, and registration date. You can opt-out of this feature during setup or implement your own CA.*
